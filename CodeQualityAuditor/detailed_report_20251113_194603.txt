@@ -1,0 +1,385 @@
+ENHANCED CODE QUALITY AUDITOR REPORT
+==================================================
+
+Generated: 2025-11-13 19:46:03.469447
+Files analyzed: 2
+Overall quality score: 75.0/100
+
+CATEGORY SCORES:
+--------------------
+Security: 70.0/100
+Style: 0.0/100
+Complexity: 100.0/100
+Best_Practice: 90.0/100
+
+ISSUES FOUND: 90
+--------------------
+
+1. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 21 has trailing whitespace
+
+2. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 24 has trailing whitespace
+
+3. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 27 has trailing whitespace
+
+4. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 29 has trailing whitespace
+
+5. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 33 has trailing whitespace
+
+6. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 36 has trailing whitespace
+
+7. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 40 has trailing whitespace
+
+8. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 48 has trailing whitespace
+
+9. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 56 has trailing whitespace
+
+10. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 61 has trailing whitespace
+
+11. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 63 has trailing whitespace
+
+12. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 67 has trailing whitespace
+
+13. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 71 has trailing whitespace
+
+14. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 75 has trailing whitespace
+
+15. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 79 has trailing whitespace
+
+16. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 87 has trailing whitespace
+
+17. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 90 has trailing whitespace
+
+18. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 92 too long (82 characters)
+
+19. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 100 has trailing whitespace
+
+20. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 101 too long (81 characters)
+
+21. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 109 has trailing whitespace
+
+22. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 119 has trailing whitespace
+
+23. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 121 has trailing whitespace
+
+24. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 125 has trailing whitespace
+
+25. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 136 has trailing whitespace
+
+26. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 146 has trailing whitespace
+
+27. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 149 has trailing whitespace
+
+28. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 151 has trailing whitespace
+
+29. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 154 has trailing whitespace
+
+30. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 157 has trailing whitespace
+
+31. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 166 too long (96 characters)
+
+32. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 170 has trailing whitespace
+
+33. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 176 too long (113 characters)
+
+34. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 180 has trailing whitespace
+
+35. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 183 has trailing whitespace
+
+36. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 185 has trailing whitespace
+
+37. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 188 has trailing whitespace
+
+38. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 198 has trailing whitespace
+
+39. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 208 has trailing whitespace
+
+40. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 210 has trailing whitespace
+
+41. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 215 too long (116 characters)
+
+42. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 217 has trailing whitespace
+
+43. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 226 has trailing whitespace
+
+44. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 230 has trailing whitespace
+
+45. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 232 has trailing whitespace
+
+46. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 241 too long (93 characters)
+
+47. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 242 too long (162 characters)
+
+48. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 243 too long (175 characters)
+
+49. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 248 too long (103 characters)
+
+50. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 250 too long (82 characters)
+
+51. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 254 too long (156 characters)
+
+52. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 261 too long (86 characters)
+
+53. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 263 has trailing whitespace
+
+54. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 265 too long (141 characters)
+
+55. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 270 has trailing whitespace
+
+56. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 273 has trailing whitespace
+
+57. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 280 too long (153 characters)
+
+58. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 285 has trailing whitespace
+
+59. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 288 has trailing whitespace
+
+60. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 292 has trailing whitespace
+
+61. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 298 too long (94 characters)
+
+62. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 299 too long (82 characters)
+
+63. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 304 too long (84 characters)
+
+64. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 309 has trailing whitespace
+
+65. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 312 has trailing whitespace
+
+66. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 313 too long (123 characters)
+
+67. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 320 has trailing whitespace
+
+68. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 323 has trailing whitespace
+
+69. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 325 has trailing whitespace
+
+70. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 332 has trailing whitespace
+
+71. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 337 has trailing whitespace
+
+72. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 344 has trailing whitespace
+
+73. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 350 has trailing whitespace
+
+74. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 353 has trailing whitespace
+
+75. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 358 has trailing whitespace
+
+76. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 363 has trailing whitespace
+
+77. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 367 too long (82 characters)
+
+78. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 369 too long (88 characters)
+
+79. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 371 too long (87 characters)
+
+80. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 372 has trailing whitespace
+
+81. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 377 has trailing whitespace
+
+82. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 381 has trailing whitespace
+
+83. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 384 has trailing whitespace
+
+84. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 388 has trailing whitespace
+
+85. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 393 has trailing whitespace
+
+86. [LOW] STYLE
+   File: code_analyzer.py
+   Issue: Line 398 has trailing whitespace
+
+87. [HIGH] SECURITY
+   File: test_code.py
+   Issue: Hardcoded password detected
+
+88. [HIGH] SECURITY
+   File: test_code.py
+   Issue: Hardcoded API key detected
+
+89. [LOW] STYLE
+   File: test_code.py
+   Issue: Line 6 too long (111 characters)
+
+90. [MEDIUM] BEST_PRACTICE
+   File: test_code.py
+   Issue: Bare except clause - use specific exceptions
+
+FILES ANALYZED:
+--------------------
+- code_analyzer.py
+- test_code.py
+
+RECOMMENDATIONS:
+--------------------
+⚠️  Good code quality. Address medium/high severity issues.

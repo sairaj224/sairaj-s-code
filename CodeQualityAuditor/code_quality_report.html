@@ -1,0 +1,340 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>CodeQuality Auditor Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+                .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+                .header { text-align: center; background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 20px; border-radius: 10px; margin-bottom: 30px; }
+                .score { font-size: 3em; font-weight: bold; margin: 20px 0; }
+                .score-excellent { color: #28a745; }
+                .score-good { color: #ffc107; }
+                .score-poor { color: #dc3545; }
+                .category { margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 5px; }
+                .issues { margin-top: 30px; }
+                .issue { padding: 10px; margin: 5px 0; border-left: 4px solid; }
+                .high { border-color: #dc3545; background: #ffe6e6; }
+                .medium { border-color: #ffc107; background: #fff3cd; }
+                .low { border-color: #17a2b8; background: #d1ecf1; }
+                .metric { display: inline-block; width: 200px; margin: 10px; padding: 15px; background: #f8f9fa; border-radius: 5px; text-align: center; }
+                .score-breakdown { background: #e9ecef; padding: 20px; border-radius: 10px; margin: 20px 0; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <div class="header">
+                    <h1>🔍 CodeQuality Auditor Report</h1>
+                    <p>Generated on 2025-11-15 16:43:55</p>
+                </div>
+                
+                <div style="text-align: center;">
+                    <div class="score score-good">
+                        70.5/100
+                    </div>
+                    <p>Overall Code Quality Score</p>
+                </div>
+                
+                <div class="score-breakdown">
+                    <h3 style="text-align: center; margin-top: 0;">📊 Score Breakdown</h3>
+                    <div style="text-align: center;">
+        
+                        <div class="metric">
+                            <h3>Security</h3>
+                            <div style="font-size: 1.5em; font-weight: bold; color: #dc3545">
+                                50.0/100
+                            </div>
+                        </div>
+            
+                        <div class="metric">
+                            <h3>Style</h3>
+                            <div style="font-size: 1.5em; font-weight: bold; color: #dc3545">
+                                20.0/100
+                            </div>
+                        </div>
+            
+                        <div class="metric">
+                            <h3>Complexity</h3>
+                            <div style="font-size: 1.5em; font-weight: bold; color: #28a745">
+                                100.0/100
+                            </div>
+                        </div>
+            
+                        <div class="metric">
+                            <h3>Best_Practice</h3>
+                            <div style="font-size: 1.5em; font-weight: bold; color: #28a745">
+                                95.0/100
+                            </div>
+                        </div>
+            
+                    </div>
+                </div>
+                
+                <div class="issues">
+                    <h2>📋 Detailed Issues Found ({len(self.issues)} total)</h2>
+        <h3>🚨 High Severity Issues</h3>
+                        <div class="issue high">
+                            <strong>[SECURITY]</strong> in <code>test_code.py</code><br>
+                            Hardcoded password detected
+                        </div>
+                    
+                        <div class="issue high">
+                            <strong>[SECURITY]</strong> in <code>test_code.py</code><br>
+                            Hardcoded API key detected
+                        </div>
+                    
+                        <div class="issue high">
+                            <strong>[SECURITY]</strong> in <code>test_code.py</code><br>
+                            Potential SQL injection vulnerability
+                        </div>
+                    <h3>⚠️ Medium Severity Issues</h3>
+                        <div class="issue medium">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Line 11 too long (160 characters)
+                        </div>
+                    <h3>💡 Low Severity Issues</h3>
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 21 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 24 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 27 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 29 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 33 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 36 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 40 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 48 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 56 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 61 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 63 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 67 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 71 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 75 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 79 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 87 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 90 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 92 long (82 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 100 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 101 long (81 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 109 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 119 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 122 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 124 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 128 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 131 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 150 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 152 long (81 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 160 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 162 long (92 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 170 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 172 long (93 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 173 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 175 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 179 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 182 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 191 long (96 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Line 199 long (92 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>code_analyzer.py</code><br>
+                            Missing spaces around operators
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Line 15 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Line 16 long (99 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Line 24 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Line 33 long (91 characters)
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Line 53 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Line 55 has trailing whitespace
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[STYLE]</strong> in <code>test_code.py</code><br>
+                            Missing spaces around operators
+                        </div>
+                    
+                        <div class="issue low">
+                            <strong>[BEST_PRACTICE]</strong> in <code>test_code.py</code><br>
+                            Wildcard import (*) detected
+                        </div>
+                    
+                </div>
+                
+                <div style="margin-top: 40px; padding: 20px; background: #e9ecef; border-radius: 5px; text-align: center;">
+                    <p><strong>Weighting:</strong> Security (40%) | Best Practices (30%) | Complexity (20%) | Style (10%)</p>
+                    <p>Generated by CodeQuality Auditor | Enhanced Version with Fixed Scoring</p>
+                </div>
+            </div>
+        </body>
+        </html>
+        

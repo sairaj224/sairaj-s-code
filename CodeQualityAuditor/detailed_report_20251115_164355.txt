@@ -1,0 +1,140 @@
+ENHANCED CODE QUALITY AUDITOR REPORT
+==================================================
+
+Generated: 2025-11-15 16:43:55.818821
+Files analyzed: 2
+Overall quality score: 70.5/100
+
+CATEGORY SCORES:
+--------------------
+Security: 50.0/100
+Style: 20.0/100
+Complexity: 100.0/100
+Best_Practice: 95.0/100
+
+ISSUES FOUND: 51
+--------------------
+
+HIGH SEVERITY (3):
+  1. [SECURITY] test_code.py
+      Hardcoded password detected
+  2. [SECURITY] test_code.py
+      Hardcoded API key detected
+  3. [SECURITY] test_code.py
+      Potential SQL injection vulnerability
+
+MEDIUM SEVERITY (1):
+  1. [STYLE] test_code.py
+      Line 11 too long (160 characters)
+
+LOW SEVERITY (47):
+  1. [STYLE] code_analyzer.py
+      Line 21 has trailing whitespace
+  2. [STYLE] code_analyzer.py
+      Line 24 has trailing whitespace
+  3. [STYLE] code_analyzer.py
+      Line 27 has trailing whitespace
+  4. [STYLE] code_analyzer.py
+      Line 29 has trailing whitespace
+  5. [STYLE] code_analyzer.py
+      Line 33 has trailing whitespace
+  6. [STYLE] code_analyzer.py
+      Line 36 has trailing whitespace
+  7. [STYLE] code_analyzer.py
+      Line 40 has trailing whitespace
+  8. [STYLE] code_analyzer.py
+      Line 48 has trailing whitespace
+  9. [STYLE] code_analyzer.py
+      Line 56 has trailing whitespace
+  10. [STYLE] code_analyzer.py
+      Line 61 has trailing whitespace
+  11. [STYLE] code_analyzer.py
+      Line 63 has trailing whitespace
+  12. [STYLE] code_analyzer.py
+      Line 67 has trailing whitespace
+  13. [STYLE] code_analyzer.py
+      Line 71 has trailing whitespace
+  14. [STYLE] code_analyzer.py
+      Line 75 has trailing whitespace
+  15. [STYLE] code_analyzer.py
+      Line 79 has trailing whitespace
+  16. [STYLE] code_analyzer.py
+      Line 87 has trailing whitespace
+  17. [STYLE] code_analyzer.py
+      Line 90 has trailing whitespace
+  18. [STYLE] code_analyzer.py
+      Line 92 long (82 characters)
+  19. [STYLE] code_analyzer.py
+      Line 100 has trailing whitespace
+  20. [STYLE] code_analyzer.py
+      Line 101 long (81 characters)
+  21. [STYLE] code_analyzer.py
+      Line 109 has trailing whitespace
+  22. [STYLE] code_analyzer.py
+      Line 119 has trailing whitespace
+  23. [STYLE] code_analyzer.py
+      Line 122 has trailing whitespace
+  24. [STYLE] code_analyzer.py
+      Line 124 has trailing whitespace
+  25. [STYLE] code_analyzer.py
+      Line 128 has trailing whitespace
+  26. [STYLE] code_analyzer.py
+      Line 131 has trailing whitespace
+  27. [STYLE] code_analyzer.py
+      Line 150 has trailing whitespace
+  28. [STYLE] code_analyzer.py
+      Line 152 long (81 characters)
+  29. [STYLE] code_analyzer.py
+      Line 160 has trailing whitespace
+  30. [STYLE] code_analyzer.py
+      Line 162 long (92 characters)
+  31. [STYLE] code_analyzer.py
+      Line 170 has trailing whitespace
+  32. [STYLE] code_analyzer.py
+      Line 172 long (93 characters)
+  33. [STYLE] code_analyzer.py
+      Line 173 has trailing whitespace
+  34. [STYLE] code_analyzer.py
+      Line 175 has trailing whitespace
+  35. [STYLE] code_analyzer.py
+      Line 179 has trailing whitespace
+  36. [STYLE] code_analyzer.py
+      Line 182 has trailing whitespace
+  37. [STYLE] code_analyzer.py
+      Line 191 long (96 characters)
+  38. [STYLE] code_analyzer.py
+      Line 199 long (92 characters)
+  39. [STYLE] code_analyzer.py
+      Missing spaces around operators
+  40. [STYLE] test_code.py
+      Line 15 has trailing whitespace
+  41. [STYLE] test_code.py
+      Line 16 long (99 characters)
+  42. [STYLE] test_code.py
+      Line 24 has trailing whitespace
+  43. [STYLE] test_code.py
+      Line 33 long (91 characters)
+  44. [STYLE] test_code.py
+      Line 53 has trailing whitespace
+  45. [STYLE] test_code.py
+      Line 55 has trailing whitespace
+  46. [STYLE] test_code.py
+      Missing spaces around operators
+  47. [BEST_PRACTICE] test_code.py
+      Wildcard import (*) detected
+
+FILES ANALYZED:
+--------------------
+- code_analyzer.py
+- test_code.py
+
+SCORING WEIGHTS:
+--------------------
+Security: 40% (Most important)
+Best Practices: 30%
+Complexity: 20%
+Style: 10% (Least important)
+
+RECOMMENDATIONS:
+--------------------
+⚠️  Good code quality. Focus on high severity issues first.
