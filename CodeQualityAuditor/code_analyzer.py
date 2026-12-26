@@ -3,6 +3,7 @@ print("With Scoring System + Web Interface + PDF Reports")
 print("=" * 50)
 
 import os
+import sys
 import json
 import webbrowser
 from datetime import datetime
@@ -20,7 +21,10 @@ class EnhancedCodeAnalyzer:
         }
     
     def analyze_project(self, project_path="."):
-        python_files = self._find_python_files(project_path)
+        if os.path.isfile(project_path):
+            python_files = [project_path]
+        else:
+            python_files = self._find_python_files(project_path)
         
         if not python_files:
             return {"error": "No Python files found"}
@@ -482,7 +486,9 @@ def main():
     print("=" * 60)
     
     # Analyze current project
-    results = analyzer.analyze_project()
+    target_path = sys.argv[1] if len(sys.argv) > 1 else "."
+    print(f"Target: {os.path.abspath(target_path)}")
+    results = analyzer.analyze_project(target_path)
     
     if 'error' in results:
         print(f"❌ {results['error']}")

@@ -1,0 +1,11 @@
+Age,Salary,Score,Country,Purchased
+25,50000,88,USA,No
+30,60000,92,UK,Yes
+35,75000,85,France,Yes
+40,80000,95,USA,Yes
+25,50000,88,USA,No
+22,45000,78,UK,No
+45,90000,90,France,Yes
+28,55000,82,USA,No
+50,100000,98,Germany,Yes
+32,62000,84,UK,No

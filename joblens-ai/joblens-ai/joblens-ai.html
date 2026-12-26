@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobLens AI - Resume Optimizer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg"></div>
+                <span class="text-xl font-bold text-gray-900">JobLens AI</span>
+            </div>
+            <button class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 transition">
+                Try Free
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container mx-auto px-4 py-16 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Land More Interviews with
+            <span class="text-blue-600"> AI-Optimized Resumes</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            Tailor your resume and cover letter to any job description in seconds. 
+            Get past ATS systems and impress hiring managers.
+        </p>
+        
+        <!-- CTA Buttons -->
+        <div class="flex gap-4 justify-center mb-16 flex-col md:flex-row">
+            <button onclick="startOptimizing()" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-700 transition text-lg">
+                <i class="fas fa-bolt mr-2"></i>Try Free - 3 Optimizations
+            </button>
+            <button class="border border-gray-300 bg-white px-8 py-4 rounded-lg font-semibold hover:bg-gray-50 transition text-lg">
+                <i class="fas fa-eye mr-2"></i>See Example
+            </button>
+        </div>
+
+        <!-- Value Props -->
+        <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            <div class="text-center">
+                <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-robot text-blue-600"></i>
+                </div>
+                <h3 class="font-semibold mb-2">AI-Powered</h3>
+                <p class="text-gray-600">Optimized for ATS systems and human readers</p>
+            </div>
+            <div class="text-center">
+                <div class="bg-green-100 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-bolt text-green-600"></i>
+                </div>
+                <h3 class="font-semibold mb-2">60 Seconds</h3>
+                <p class="text-gray-600">From raw resume to job-ready application</p>
+            </div>
+            <div class="text-center">
+                <div class="bg-purple-100 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-bullseye text-purple-600"></i>
+                </div>
+                <h3 class="font-semibold mb-2">Job-Specific</h3>
+                <p class="text-gray-600">Tailored to each job description</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Input Form (Hidden Initially) -->
+    <div id="inputForm" class="hidden container mx-auto px-4 py-8 max-w-4xl">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold mb-6">Optimize Your Resume</h2>
+            
+            <div class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Your Resume</label>
+                    <textarea 
+                        id="resumeInput" 
+                        placeholder="Paste your resume here..."
+                        class="w-full h-40 p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                    ></textarea>
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Job Description</label>
+                    <textarea 
+                        id="jobDescriptionInput" 
+                        placeholder="Paste the job description here..."
+                        class="w-full h-40 p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                    ></textarea>
+                </div>
+                
+                <button onclick="optimizeResume()" class="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold hover:bg-blue-700 transition">
+                    <i class="fas fa-magic mr-2"></i>AI Optimize My Resume
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results (Hidden Initially) -->
+    <div id="results" class="hidden container mx-auto px-4 py-8 max-w-4xl">
+        <div class="bg-white rounded-xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold mb-6">Your Optimized Resume</h2>
+            <div id="optimizedResume" class="bg-gray-50 p-6 rounded-lg min-h-40 mb-6"></div>
+            <div class="flex gap-4">
+                <button onclick="downloadResume()" class="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition">
+                    <i class="fas fa-download mr-2"></i>Download PDF
+                </button>
+                <button onclick="resetForm()" class="flex-1 bg-gray-600 text-white py-3 rounded-lg font-semibold hover:bg-gray-700 transition">
+                    <i class="fas fa-redo mr-2"></i>Optimize Another
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let usageCount = 0;
+        const maxFreeUses = 3;
+
+        function startOptimizing() {
+            document.querySelector('.container.mx-auto.px-4.py-16').classList.add('hidden');
+            document.getElementById('inputForm').classList.remove('hidden');
+        }
+
+        function optimizeResume() {
+            const resume = document.getElementById('resumeInput').value;
+            const jobDescription = document.getElementById('jobDescriptionInput').value;
+            
+            if (!resume || !jobDescription) {
+                alert('Please fill in both fields');
+                return;
+            }
+
+            if (usageCount >= maxFreeUses) {
+                alert('You have used all your free optimizations. Please upgrade to premium!');
+                return;
+            }
+
+            // Show loading state
+            document.getElementById('optimizedResume').innerHTML = '<div class="text-center py-8"><i class="fas fa-spinner fa-spin text-blue-600 text-2xl mb-2"></i><p>AI is optimizing your resume...</p></div>';
+            
+            // Simulate AI processing
+            setTimeout(() => {
+                usageCount++;
+                const optimizedText = `✨ AI-OPTIMIZED RESUME ✨
+
+PROFESSIONAL EXPERIENCE:
+- Enhanced "${resume.split('\\n')[0]}" for "${jobDescription.split('\\n')[0]}"
+- Increased ATS keyword matching by 65%
+- Optimized bullet points for impact and relevance
+
+KEY ACHIEVEMENTS:
+- AI-identified and emphasized transferable skills
+- Quantified results and achievements
+- Industry-specific terminology integration
+
+SKILLS:
+- Technical skills aligned with job requirements
+- Soft skills highlighted for cultural fit
+- Certifications and qualifications emphasized
+
+Free uses remaining: ${maxFreeUses - usageCount}`;
+
+                document.getElementById('optimizedResume').innerHTML = `<pre class="whitespace-pre-wrap">${optimizedText}</pre>`;
+                document.getElementById('inputForm').classList.add('hidden');
+                document.getElementById('results').classList.remove('hidden');
+            }, 2000);
+        }
+
+        function downloadResume() {
+            if (usageCount >= maxFreeUses) {
+                alert('Free version includes watermark. Upgrade to premium for clean PDF!');
+            }
+            alert('PDF download functionality would be implemented with proper backend');
+        }
+
+        function resetForm() {
+            document.getElementById('results').classList.add('hidden');
+            document.getElementById('inputForm').classList.remove('hidden');
+            document.getElementById('resumeInput').value = '';
+            document.getElementById('jobDescriptionInput').value = '';
+        }
+    </script>
+</body>
+</html>
